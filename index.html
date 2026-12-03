@@ -1128,7 +1128,7 @@ footer {
     const img = document.createElement('img');
     img.src     = `${BASE_URL}/pictures/photo${i}.png`;
     img.alt     = `Фото техники ТандемСтрой ${i}`;
-    img.loading = i <= 2 ? 'eager' : 'lazy';
+    img.loading = 'eager';
     img.onerror = function() { slide.style.display = 'none'; };
     slide.appendChild(img);
     track.appendChild(slide);
